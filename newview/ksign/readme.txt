@@ -1,0 +1,1 @@
+This code is used to simulate the computation of the RSA threshold k-signature. You can change RSA key length in Line 16. 

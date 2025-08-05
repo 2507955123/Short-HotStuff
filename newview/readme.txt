@@ -1,0 +1,1 @@
+To achieve optimistic responsiveness in the NewView Phase, Short-HotStuff's primary cost lies in the additional computation required.  We provide the specific computation programs in the "RSAsign" folder and "ksign" folder to facilitate testing.
